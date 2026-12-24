@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منيو عيش وضلوع | Rice &amp; Ribs</title>
+<meta name="description" content="منيو عيش وضلوع (Rice &amp; Ribs) بالأسعار: أطباق اللحم والدجاج، المرق، الأطباق الجانبية، السلطات والمخللات. فرعا قلالي وعسكر بالبحرين.">
+<meta name="theme-color" content="#4E6551">
+<meta property="og:title" content="منيو عيش وضلوع | Rice &amp; Ribs">
+<meta property="og:description" content="أكلات شعبية بحرينية: أرز بلحم أو دجاج بخمس أحجام، ومعاه مرق وسلطات ومخللات. الأسعار بالدينار البحريني.">
+<meta property="og:image" content="gozi-meat.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green:#4E6551; --orange:#F49500; --gold:#FAB10B; --red:#7D1D15;
+  --turq:#1F7E86; --clay:#B06A44; --sand:#F4EFE4; --cream:#F7F5EF;
+  --ink:#2A2320; --muted:#6B625C;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--cream); color: var(--ink);
+  font-family: "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+.page { max-width: 1040px; margin: 0 auto; padding: 16px; }
+.card {
+  background: #fff; border-radius: 24px; padding: 26px 24px 32px;
+  box-shadow: 0 1px 2px rgba(42,35,32,.06), 0 12px 32px rgba(42,35,32,.06);
+}
+.band { display:block; width:100%; height:14px; margin: 0 0 20px; border-radius:6px; }
+
+.hero {
+  position: relative; overflow: hidden; border-radius: 20px; padding: 26px 22px 22px;
+  background-color: var(--green);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='.09' stroke-width='1.5'%3E%3Cpath d='M0 19 L10 1 L20 19 L30 1 L40 19'/%3E%3Cpath d='M0 1 L10 19 L20 1 L30 19 L40 1'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 40px 20px;
+  box-shadow: inset 0 4px 0 0 var(--turq), inset 0 5px 0 0 rgba(250,177,11,.85);
+  display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+}
+.hero-logo { display:block; width: 190px; max-width: 60%; height: auto; }
+.hero-orders { display:flex; flex-direction: column; gap: 3px; }
+.hero-orders .label { font-size: 12px; letter-spacing: .04em; color: #CFE0CE; }
+.hero-orders a { color: var(--cream); text-decoration: none; font-size: 14px; font-weight: 600; }
+.hero-orders a bdi { color: var(--gold); }
+
+.title { margin: 34px 0 0; }
+.title h1 { margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -.01em; }
+.title .fact { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+.title .intro { margin: 18px 0 0; font-size: 17px; line-height: 1.85; color: #4A423C; max-width: 64ch; }
+
+.palm-divider, .henna-divider { display:flex; align-items:center; gap:12px; margin: 34px 0 26px; }
+.palm-divider .line, .henna-divider .line { flex:1; height:1px; background: var(--clay); opacity:.35; }
+.palm-divider svg, .henna-divider svg { display:block; }
+
+.photos { display:flex; gap:12px; overflow-x:auto; padding-bottom: 8px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.photos img { height: 250px; width: auto; border-radius: 14px; scroll-snap-align: start; flex: 0 0 auto; background:#eee; }
+.photos::-webkit-scrollbar { height: 6px; }
+.photos::-webkit-scrollbar-thumb { background: rgba(176,106,68,.35); border-radius: 3px; }
+
+.menu-section h2 { display:flex; align-items:center; gap: 10px; font-size: 26px; font-weight: 700; margin: 0 0 6px; }
+.dia { width: 10px; height: 10px; flex: 0 0 auto; transform: rotate(45deg); border: 1.6px solid var(--turq); background: rgba(176,106,68,.18); }
+.rows { list-style: none; margin: 0; padding: 0; }
+.row { display:flex; align-items:flex-start; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(42,35,32,.08); }
+.row:last-child { border-bottom: 0; }
+.row-main { display:flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.row-num { color: var(--clay); font-size: 14px; font-weight: 600; margin-inline-end: 5px; }
+.row-name { font-size: 19px; font-weight: 700; }
+.row-detail { flex-basis: 100%; color: var(--muted); font-size: 14.5px; line-height: 1.7; }
+.row-value { color: var(--green); font-weight: 700; font-size: 16px; white-space: nowrap; }
+
+.callout { margin: 16px 0 0; background: var(--sand); border-inline-start: 3px solid var(--turq); border-radius: 12px; padding: 14px 16px; }
+.callout b { font-size: 15px; }
+.callout p { margin: 4px 0 0; font-size: 14.5px; color: #554B44; }
+.panel { position: relative; background: var(--sand); border: 1px solid rgba(176,106,68,.28); border-radius: 16px; padding: 22px 18px 18px; }
+.panel::before { content:""; position:absolute; top:0; inset-inline:18px; height:3px; border-radius:0 0 3px 3px; background: var(--turq); }
+.panel h2 { font-size: 15px; font-weight: 700; color: var(--muted); margin: 0 0 10px; }
+.facts { list-style:none; margin:0; padding:0; }
+.facts li { display:flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid rgba(176,106,68,.18); font-size: 15px; }
+.facts li:last-child { border-bottom: 0; }
+.facts .k { color: var(--muted); }
+.facts .v { font-weight: 600; }
+.panel a { color: var(--green); }
+
+.braid { display:block; width:100%; height:14px; margin: 34px 0 10px; }
+.closing { margin: 0; font-size: 13.5px; line-height: 1.8; color: var(--muted); text-align: center; }
+.foot { margin: 14px 0 0; text-align:center; font-size: 13px; color: var(--muted); }
+.foot a { color: var(--green); }
+
+@media (max-width: 600px) {
+  body { background: #fff; }
+  .page { padding: 0; }
+  .card { border-radius: 0; padding: 14px 16px 26px; box-shadow: none; }
+  .band { height: 12px; margin-bottom: 14px; }
+  .hero { padding: 24px 18px 20px; flex-direction: column; align-items: center; gap: 14px; }
+  .hero-logo { width: 178px; max-width: 82%; }
+  .hero-orders { align-items: center; }
+  .title { margin-top: 26px; }
+  .title h1 { font-size: 30px; }
+  .title .intro { font-size: 16px; margin-top: 14px; }
+  .photos img { height: 190px; }
+  .menu-section h2 { font-size: 22px; }
+  .row { gap: 10px; }
+  .row-name { font-size: 18px; }
+  .row-detail { font-size: 14px; }
+  .row-value { font-size: 15px; }
+  .palm-divider, .henna-divider { margin: 26px 0 20px; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="card">
+    <svg class="band" aria-hidden="true" height="14">
+      <defs><pattern id="weave" width="36" height="14" patternUnits="userSpaceOnUse">
+        <path d="M0 13 L9 1 L18 13 L27 1 L36 13" fill="none" stroke="#1F7E86" stroke-width="2"/>
+        <path d="M0 1 L9 13 L18 1 L27 13 L36 1" fill="none" stroke="#B06A44" stroke-opacity=".9" stroke-width="2"/>
+      </pattern></defs>
+      <rect width="100%" height="14" fill="url(#weave)"/>
+    </svg>
+
+    <header class="hero">
+      <img class="hero-logo" src="logo.png" alt="شعار عيش وضلوع — Rice &amp; Ribs" width="520" height="346">
+      <div class="hero-orders">
+        <span class="label">الطلب من الفرعين</span>
+        <a href="tel:+97338111211">قلالي <bdi>38111211</bdi></a>
+        <a href="tel:+97338111311">عسكر <bdi>38111311</bdi></a>
+      </div>
+    </header>
+
+    <div class="title">
+      <h1>المنيو</h1>
+      <p class="fact">٢٤ صنفًا في ٦ أقسام</p>
+      <p class="intro">أكلات شعبية بحرينية: أرز بلحم أو دجاج بخمس أحجام، ومعاه مرق وسلطات ومخللات. الأسعار بالدينار البحريني زي ما هي في منيو المطعم المطبوع.</p>
+    </div>
+
+    <div class="palm-divider" aria-hidden="true"><span class="line"></span>
+      <svg width="96" height="30" viewBox="0 0 96 30">
+        <g fill="none" stroke="#B06A44" stroke-width="1.5" stroke-linecap="round">
+          <path d="M48 28c0-6 0-10 0-14"/><path d="M48 14c-5-6-12-8-18-6"/><path d="M48 14c5-6 12-8 18-6"/>
+          <path d="M48 14c-3-7-9-11-15-11"/><path d="M48 14c3-7 9-11 15-11"/><path d="M48 14c0-8 0-12 0-13"/>
+        </g>
+        <g fill="none" stroke="#1F7E86" stroke-width="1.4"><path d="M20 28h-14"/><path d="M76 28h14"/></g>
+        <circle cx="48" cy="17" r="2" fill="#FAB10B"/>
+      </svg>
+      <span class="line"></span>
+    </div>
+
+    <div class="photos">
+      <img src="gozi-meat.jpg" alt="طبق غوزي لحم" loading="lazy" decoding="async">
+      <img src="gozi-chicken.jpg" alt="طبق غوزي دجاج" loading="lazy" decoding="async">
+      <img src="majboos-meat.jpg" alt="طبق مجبوس لحم" loading="lazy" decoding="async">
+      <img src="madfoon-meat.jpg" alt="طبق مدفون لحم" loading="lazy" decoding="async">
+      <img src="mandi-chicken.jpg" alt="طبق مندي دجاج" loading="lazy" decoding="async">
+      <img src="biryani-chicken.jpg" alt="طبق برياني دجاج" loading="lazy" decoding="async">
+    </div>
+
+    <section class="menu-section">
+      <h2><span class="dia" aria-hidden="true"></span>أطباق اللحم</h2>
+      <ul class="rows">
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">1.</span> غوزي لحم</span><span class="row-detail">قطعة 2.5 · قطعتين 5 · ثلاث قطع 7.5 · أربع قطع 10 · خمس قطع 12.5</span></span>
+          <span class="row-value">من 2.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">2.</span> مجبوس لحم</span><span class="row-detail">قطعة 2.5 · قطعتين 5 · ثلاث قطع 7.5 · أربع قطع 10 · خمس قطع 12.5</span></span>
+          <span class="row-value">من 2.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">3.</span> مدفون لحم</span><span class="row-detail">قطعة 2.5 · قطعتين 5 · ثلاث قطع 7.5 · أربع قطع 10 · خمس قطع 12.5</span></span>
+          <span class="row-value">من 2.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">4.</span> مندي لحم</span><span class="row-detail">قطعة 2.5 · قطعتين 5 · ثلاث قطع 7.5 · أربع قطع 10 · خمس قطع 12.5</span></span>
+          <span class="row-value">من 2.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">5.</span> برياني لحم</span><span class="row-detail">قطعة 2.5 · قطعتين 5 · ثلاث قطع 7.5 · أربع قطع 10 · خمس قطع 12.5</span></span>
+          <span class="row-value">من 2.5 د.ب</span>
+        </li>
+      </ul>
+    </section>
+    <div class="henna-divider" aria-hidden="true"><span class="line"></span>
+      <svg width="72" height="22" viewBox="0 0 72 22"><path d="M36 2.5l7.5 8.5L36 19.5 28.5 11z" fill="none" stroke="#1F7E86" stroke-width="1.6"/><path d="M36 8l2.4 3-2.4 3-2.4-3z" fill="#B06A44"/><circle cx="24" cy="11" r="1.7" fill="#B06A44"/><circle cx="48" cy="11" r="1.7" fill="#B06A44"/></svg>
+      <span class="line"></span></div>
+    <section class="menu-section">
+      <h2><span class="dia" aria-hidden="true"></span>أطباق الدجاج</h2>
+      <ul class="rows">
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">6.</span> غوزي دجاج</span><span class="row-detail">ربع 1.5 · نصف 2.5 · دجاجة 5 · دجاجة ونص 7.4 · دجاجتين 9.7</span></span>
+          <span class="row-value">من 1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">7.</span> مجبوس دجاج</span><span class="row-detail">ربع 1.5 · نصف 2.5 · دجاجة 5 · دجاجة ونص 7.4 · دجاجتين 9.7</span></span>
+          <span class="row-value">من 1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">8.</span> مدفون دجاج</span><span class="row-detail">ربع 1.5 · نصف 2.5 · دجاجة 5 · دجاجة ونص 7.4 · دجاجتين 9.7</span></span>
+          <span class="row-value">من 1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">9.</span> مندي دجاج</span><span class="row-detail">ربع 1.5 · نصف 2.5 · دجاجة 5 · دجاجة ونص 7.4 · دجاجتين 9.7</span></span>
+          <span class="row-value">من 1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">10.</span> برياني دجاج</span><span class="row-detail">ربع 1.5 · نصف 2.5 · دجاجة 5 · دجاجة ونص 7.4 · دجاجتين 9.7</span></span>
+          <span class="row-value">من 1.5 د.ب</span>
+        </li>
+      </ul>
+    </section>
+    <div class="henna-divider" aria-hidden="true"><span class="line"></span>
+      <svg width="72" height="22" viewBox="0 0 72 22"><path d="M36 2.5l7.5 8.5L36 19.5 28.5 11z" fill="none" stroke="#1F7E86" stroke-width="1.6"/><path d="M36 8l2.4 3-2.4 3-2.4-3z" fill="#B06A44"/><circle cx="24" cy="11" r="1.7" fill="#B06A44"/><circle cx="48" cy="11" r="1.7" fill="#B06A44"/></svg>
+      <span class="line"></span></div>
+    <section class="menu-section">
+      <h2><span class="dia" aria-hidden="true"></span>أطباق المرق</h2>
+      <ul class="rows">
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">11.</span> دجاج</span></span>
+          <span class="row-value">2 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">12.</span> لحم</span></span>
+          <span class="row-value">2.5 د.ب</span>
+        </li>
+      </ul>
+      <div class="callout"><b>الصفحة كده في المنيو</b><p>الصفحة الأصلية مكتوب فيها «دجاج» و«لحم» بس، من غير اسم للطبق.</p></div>
+    </section>
+    <div class="henna-divider" aria-hidden="true"><span class="line"></span>
+      <svg width="72" height="22" viewBox="0 0 72 22"><path d="M36 2.5l7.5 8.5L36 19.5 28.5 11z" fill="none" stroke="#1F7E86" stroke-width="1.6"/><path d="M36 8l2.4 3-2.4 3-2.4-3z" fill="#B06A44"/><circle cx="24" cy="11" r="1.7" fill="#B06A44"/><circle cx="48" cy="11" r="1.7" fill="#B06A44"/></svg>
+      <span class="line"></span></div>
+    <section class="menu-section">
+      <h2><span class="dia" aria-hidden="true"></span>أطباق جانبية</h2>
+      <ul class="rows">
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">13.</span> هريس</span></span>
+          <span class="row-value">1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">14.</span> مضرونة</span></span>
+          <span class="row-value">1.7 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">15.</span> كشري</span></span>
+          <span class="row-value">1.7 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">16.</span> معكرونة</span></span>
+          <span class="row-value">1.5 د.ب</span>
+        </li>
+      </ul>
+    </section>
+    <div class="henna-divider" aria-hidden="true"><span class="line"></span>
+      <svg width="72" height="22" viewBox="0 0 72 22"><path d="M36 2.5l7.5 8.5L36 19.5 28.5 11z" fill="none" stroke="#1F7E86" stroke-width="1.6"/><path d="M36 8l2.4 3-2.4 3-2.4-3z" fill="#B06A44"/><circle cx="24" cy="11" r="1.7" fill="#B06A44"/><circle cx="48" cy="11" r="1.7" fill="#B06A44"/></svg>
+      <span class="line"></span></div>
+    <section class="menu-section">
+      <h2><span class="dia" aria-hidden="true"></span>سلطات ومقبلات</h2>
+      <ul class="rows">
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">17.</span> التبولة</span></span>
+          <span class="row-value">0.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">18.</span> روب وخيار</span></span>
+          <span class="row-value">0.7 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">19.</span> فتوش</span></span>
+          <span class="row-value">1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">20.</span> سلطة خضر</span></span>
+          <span class="row-value">1 د.ب</span>
+        </li>
+      </ul>
+    </section>
+    <div class="henna-divider" aria-hidden="true"><span class="line"></span>
+      <svg width="72" height="22" viewBox="0 0 72 22"><path d="M36 2.5l7.5 8.5L36 19.5 28.5 11z" fill="none" stroke="#1F7E86" stroke-width="1.6"/><path d="M36 8l2.4 3-2.4 3-2.4-3z" fill="#B06A44"/><circle cx="24" cy="11" r="1.7" fill="#B06A44"/><circle cx="48" cy="11" r="1.7" fill="#B06A44"/></svg>
+      <span class="line"></span></div>
+    <section class="menu-section">
+      <h2><span class="dia" aria-hidden="true"></span>مخللات ومعلبات</h2>
+      <ul class="rows">
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">21.</span> معبوج أحمر</span></span>
+          <span class="row-value">1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">22.</span> معبوج أخضر</span></span>
+          <span class="row-value">1.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">23.</span> آجار الطماط</span></span>
+          <span class="row-value">2.5 د.ب</span>
+        </li>
+        <li class="row">
+          <span class="row-main"><span class="row-name"><span class="row-num">24.</span> فلفل بودر</span></span>
+          <span class="row-value">1.5 د.ب</span>
+        </li>
+      </ul>
+    </section>
+
+    <div class="henna-divider" aria-hidden="true"><span class="line"></span>
+      <svg width="72" height="22" viewBox="0 0 72 22"><path d="M36 2.5l7.5 8.5L36 19.5 28.5 11z" fill="none" stroke="#1F7E86" stroke-width="1.6"/><path d="M36 8l2.4 3-2.4 3-2.4-3z" fill="#B06A44"/><circle cx="24" cy="11" r="1.7" fill="#B06A44"/><circle cx="48" cy="11" r="1.7" fill="#B06A44"/></svg>
+      <span class="line"></span></div>
+
+    <div class="panel">
+      <h2>الفروع والطلب</h2>
+      <ul class="facts">
+        <li><span class="k">قلالي</span><span class="v"><a href="tel:+97338111211">38111211</a></span></li>
+        <li><span class="k">عسكر (مدينة حمد)</span><span class="v"><a href="tel:+97338111311">38111311</a></span></li>
+        <li><span class="k">الأسعار</span><span class="v">بالدينار البحريني</span></li>
+        <li><span class="k">المصدر</span><span class="v">منيو المطعم المطبوع</span></li>
+      </ul>
+      <p style="margin:12px 0 0;font-size:15px">الحساب على انستجرام: <a href="https://www.instagram.com/rice.and.ribs" rel="noopener">@rice.and.ribs</a></p>
+    </div>
+
+    <svg class="braid" aria-hidden="true" height="14">
+      <defs><pattern id="braid" width="26" height="14" patternUnits="userSpaceOnUse">
+        <path d="M0 13 L26 13" stroke="#1F7E86" stroke-opacity=".7" stroke-width="1.2" fill="none"/>
+        <path d="M0 12 L6.5 2 L13 12 L19.5 2 L26 12" fill="none" stroke="#FAB10B" stroke-width="1.5"/>
+        <circle cx="6.5" cy="8" r="1.4" fill="#B06A44"/><circle cx="19.5" cy="8" r="1.4" fill="#B06A44"/>
+      </pattern></defs>
+      <rect width="100%" height="14" fill="url(#braid)"/>
+    </svg>
+
+    <p class="closing">الأصناف والأسعار منقولة من منيو المطعم المطبوع بتاريخ يناير 2025، ومن غير أي تعديل. مفيش طلب أو دفع من الصفحة.</p>
+    <p class="foot">عيش وضلوع · Rice &amp; Ribs — البحرين · <a href="https://www.instagram.com/rice.and.ribs" rel="noopener">@rice.and.ribs</a></p>
+  </div>
+</main>
+</body>
+</html>
